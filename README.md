@@ -3,11 +3,15 @@
 Third-year **Computer Engineering** student at the **Universitat Politècnica de Catalunya (UPC)**.
 I'm interested in **networking and telecommunications**, **web development**, **data** and **Industry 4.0**, and I enjoy learning by building my own projects.
 
+🌐 More about me, my projects and my homelab at **[magigb.dev](https://magigb.dev)**.
+
 <details>
 <summary>Castellano</summary>
 
 Estudiante de tercero de **Ingeniería Informática** en la **Universitat Politècnica de Catalunya (UPC)**.
 Me interesan las **redes y telecomunicaciones**, el **desarrollo web**, los **datos** y la **industria 4.0**, y me gusta aprender construyendo mis propios proyectos.
+
+🌐 Más sobre mí, mis proyectos y mi homelab en **[magigb.dev](https://magigb.dev)**.
 
 </details>
 
@@ -16,6 +20,8 @@ Me interesan las **redes y telecomunicaciones**, el **desarrollo web**, los **da
 
 Estudiant de tercer d'**Enginyeria Informàtica** a la **Universitat Politècnica de Catalunya (UPC)**.
 M'interessen les **xarxes i telecomunicacions**, el **desenvolupament web**, les **dades** i la **indústria 4.0**, i m'agrada aprendre construint els meus propis projectes.
+
+🌐 Més sobre mi, els meus projectes i el meu homelab a **[magigb.dev](https://magigb.dev)**.
 
 </details>
 
@@ -83,9 +89,11 @@ M'interessen les **xarxes i telecomunicacions**, el **desenvolupament web**, les
 
 ### 📫 Let's connect
 
+🌐 <a href="https://magigb.dev"><b>magigb.dev</b></a>
+
 <a href="https://www.linkedin.com/in/magi-gb"><img height="48" src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
 &nbsp;&nbsp;
-<a href="mailto:magigarciab2@gmail.com"><img height="48" src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+<a href="mailto:info@magigb.dev"><img height="48" src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
 
 📍 Barcelona, Catalonia
 
